@@ -39,7 +39,15 @@
 }
 </script>
 <link rel="stylesheet" href="style.css">
-</head>
+<style data-payqr-std="20261214">
+.pay-qr-card{margin:0;padding:16px 12px;text-align:center;border:1px solid rgba(128,128,128,.35);border-radius:12px;box-sizing:border-box;min-width:0}
+.pay-qr-card figcaption{font-weight:600;margin:0 0 12px}
+.pay-qr-card img{width:168px!important;height:168px!important;max-width:168px;aspect-ratio:1/1;object-fit:contain;display:block;margin:0 auto}
+.pay-qr-card p{margin:12px 0 0;font-size:14px}
+.pay-qr-std-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:760px;margin:0 auto}
+*:has(>.pay-qr-card){display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:16px!important}
+@media (max-width:640px){.pay-qr-std-grid{grid-template-columns:1fr}*:has(>.pay-qr-card){grid-template-columns:1fr!important}}
+</style></head>
 <body>
 <header class="site-header">
   <div class="wrap header-inner">
@@ -157,10 +165,10 @@
   <section class="panel sponsor-panel" aria-label="赞助支持">
     <h2>赞助支持 · ¥299 起，永久使用</h2>
     <p>觉得好用，欢迎赞助支持。赞助 <b>¥299 起</b>，核对到账后为你的账号<b>永久开通</b>赞助权益。</p>
-    <img src="./pay-qr.jpg" width="320" alt="微信 / 支付宝收款码" loading="lazy">
+    <div class="pay-qr-std-grid"><figure class="pay-qr-card"><figcaption>支付宝</figcaption><img src="./pay-alipay-face.png?v=20261214payqr" alt="支付宝收款码" width="168" height="168" loading="lazy"><p>扫码付款，备注注册邮箱</p></figure><figure class="pay-qr-card"><figcaption>微信</figcaption><img src="./pay-wechat-face.png?v=20261214payqr" alt="微信收款码" width="168" height="168" loading="lazy"><p>扫码付款，备注注册邮箱</p></figure><figure class="pay-qr-card"><figcaption>Creem · USD</figcaption><img src="./creem-cover-check.png?v=20261214payqr" alt="Creem 付款二维码" width="168" height="168" loading="lazy"><p><a href="https://www.creem.io/payment/prod_2LzOQfY5EO1Ephgkk2EEQX" target="_blank" rel="noopener">或点此用美元付款</a></p></figure></div>
     <p>微信 / 支付宝扫码，付款时请备注「封面体检 + 你的注册邮箱」。</p>
     <p>海外付款（USD）：<a href="https://www.creem.io/payment/prod_2LzOQfY5EO1Ephgkk2EEQX" target="_blank" rel="noopener">Creem · Cover Checkup Sponsor $39.99</a>，也可扫下方二维码付款。</p>
-    <img src="./creem-cover-check.png" width="220" alt="Creem 付款二维码（扫码以美元付款）" loading="lazy">
+    
     <p>扫码用美元付款（Creem）/ Scan to pay in USD</p>
     <p>付款开通闭环：付款后把「注册邮箱 + 订单号 + 付款截图」发到 xinhuoyuans@qq.com（截图必传），管理员核对到账后开通，一般 24 小时内。</p>
   </section>
